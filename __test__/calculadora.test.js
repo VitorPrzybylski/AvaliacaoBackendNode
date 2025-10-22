@@ -59,7 +59,7 @@ describe('raiz dos numeros', () => {
 describe('potencia dos numeros', () => {
 
     it("testando valor zero", () => {
-        const result = ServiceCalculadora.potenciaNumeros(0,5)
+        const result = ServiceCalculadora.potenciaNumeros(5,0)
         expect(result).toBe(1)
     })
     it("testando com 10", () => {

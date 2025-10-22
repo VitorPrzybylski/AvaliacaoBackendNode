@@ -3,9 +3,7 @@ class ServiceCalculadora{
         if(isNaN(num1)||isNaN(num2)){
             throw new Error("Apenas numeros sao permitidos")
         }
-        const numero1 = num1
-        const numero2= num2
-        const result = numero1+numero2
+        const result = num1+num2
         return(result)
     }
     subtraiNumeros(num1,num2){
